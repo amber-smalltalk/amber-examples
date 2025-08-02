@@ -100,7 +100,7 @@ Notes
 =====
 
 - Since Amber version 0.10.0 [`grunt`](http://gruntjs.com/) is used as commandline build system.
-- For the global and local installation of the `amber-cli` and `bower` command line tools: The recommendation is to install them with the `-g` or `--global` option to be globally accessible. For some uses of these tools it is  taken it for granted they are installed globally.  So if you use a restricted environment where you  cannot install the command line tools globally, try do it locally and some tools might still work. There will be feedback messages if there are problems with this. For a local installation use your home directory or a subdirectory ~/bin of it. Run the  `npm` install commands without without the `-g` option, and you will find all the commands in the `dir_used/node_modules/.bin` subdirectory. Generally a local installation is not recommended.
+- For the global and local installation of the `amber-cli` and `bower` command line tools: The recommendation is to install them with the `-g` or `--global` option to be globally accessible. For some uses of these tools it is  taken it for granted they are installed globally.  So if you use a restricted environment where you  cannot install the command line tools globally, try do it locally and some tools might still work. There will be feedback messages if there are problems with this. For a local installation use your home directory or a subdirectory ~/bin of it. Run the  `npm` install commands without the `-g` option, and you will find all the commands in the `dir_used/node_modules/.bin` subdirectory. Generally a local installation is not recommended.
 
 
 Troubleshooting
@@ -115,7 +115,7 @@ Troubleshooting
 Status
 ======
 
-- All examples but the android example work fine with with [Amber](https://github.com/amber-smalltalk) version 0.13.
+- All examples but the android example work fine with [Amber](https://github.com/amber-smalltalk) version 0.13.
 - For the processingJS example see work in progress [here](https://github.com/HeSe/amber-processingJs)
 - The trysmalltalk example has been moved to its [own repository](https://github.com/amber-smalltalk/trysmalltalk) for version 0.14
 
